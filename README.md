@@ -1,10 +1,15 @@
-# Featured Projects
+# Amalraj K P
+
+### Interested in Technology, Data and Building Projects
+
+I enjoy learning new things, exploring ideas and building projects that solve real-world problems.
+
+## Featured Projects
 
 ### FNOL Claim Extraction
-
 **AI-Powered Insurance Claim Processing**
 
-An application that extracts information from insurance claim documents and helps automate claim processing and routing.
+An application that extracts information from insurance claim documents and helps automate claim processing.
 
 `Python` · `React` · `JavaScript` · `HTML` · `CSS` · `Vite` · `LLM`
 
@@ -13,10 +18,9 @@ An application that extracts information from insurance claim documents and help
 ---
 
 ### LangGraph RAG Agent
+**AI-Powered Document Assistant**
 
-**PDF Question Answering Assistant**
-
-A simple AI assistant that allows users to upload PDF documents and ask questions. It uses document retrieval to provide answers based on the uploaded content.
+An application that lets users upload PDF documents and ask questions based on their content.
 
 `Python` · `LangGraph` · `RAG` · `ChromaDB` · `Google Gemini` · `Streamlit`
 
@@ -25,10 +29,9 @@ A simple AI assistant that allows users to upload PDF documents and ask question
 ---
 
 ### Car Number Plate Detection System
+**Vehicle Number Plate Recognition**
 
-**Vehicle Detection and Recognition**
-
-A system that detects vehicle number plates, extracts the plate numbers using OCR, and stores the extracted information for further use.
+A project that detects vehicle number plates and extracts the plate numbers from images.
 
 `Python` · `YOLO` · `OpenCV` · `Tesseract OCR`
 
@@ -37,22 +40,20 @@ A system that detects vehicle number plates, extracts the plate numbers using OC
 ---
 
 ### AI-Driven Leadership Analytics
-
 **Employee Performance Analysis**
 
-A data-driven project that analyses employee performance and identifies patterns using machine learning techniques.
+A project focused on analysing employee performance and finding useful patterns in data.
 
-`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Streamlit` · `Matplotlib` · `Seaborn`
+`Python` · `Pandas` · `NumPy` · `Scikit-learn` · `Matplotlib` · `Seaborn`
 
 [Source Code](https://github.com/Amalrajkp953/AI-Driven-Leadership-Analytics-)
 
 ---
 
 ### Flipkart Recommendation System
+**Product Recommendation**
 
-**Product Recommendation System**
-
-A recommendation system that suggests similar products based on product information and calculates similarity between products.
+A system that recommends similar products based on product details and similarities.
 
 `Python` · `Pandas` · `Scikit-learn` · `TF-IDF` · `Cosine Similarity`
 
@@ -61,10 +62,9 @@ A recommendation system that suggests similar products based on product informat
 ---
 
 ### Weekend Club
-
 **Sports Community Platform**
 
-A web-based platform designed for a sports community, bringing people together through sports-related activities.
+A web platform designed to bring people together through sports and community activities.
 
 `JavaScript` · `Firebase` · `Firestore` · `Vite`
 
